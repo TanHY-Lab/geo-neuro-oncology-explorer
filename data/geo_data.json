@@ -1,5 +1,27 @@
 [
   {
+    "Accession": "GSE324348",
+    "Title": "CHKA Promotes Glioma Growth by Suppressing Neural Development",
+    "Organism": "Mus musculus",
+    "Tumor_Type": "Glioma",
+    "Tumor_Subtype": "Glioma",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 12,
+    "Platform": "28330",
+    "Country": "China",
+    "Lab": "",
+    "Institute": "General Hospital of Ningxia Medical University",
+    "Contributors": "",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "This study aimed to investigate the role of CHKA in glioma development by integrating proteomics, bioinformatics analyses, and CHKA knockout mouse models. We assessed CHKA's impact on tumor growth, neural structural remodeling, and neural circuit homeostasis. Bioinformatic analyses of CHKA downstream pathways were conducted using public databases and proteomics data. A brain glioma model with CHKA knockout mice was used. Immunohistochemistry, HE, and Luxol fast blue staining were performed to assess neuronal differentiation, synaptic structure, tumor histomorphology, and myelin integrity. CHKA deficiency significantly affected neural development pathways and disrupted neural circuits. In CHKA knockout glioma mice, tumor growth was suppressed, with reduced tumor area and clearer boundaries. However, neural structural abnormalities, such as impaired differentiation and synaptic dysfunction, were exacerbated. CHKA regulates glioma progression by modulating neuronal development and synaptic function. Its deficiency inhibits tumor growth but aggravates neural structural dysfunction, highlighting its potential as a therapeutic target in gliomas.",
+    "Overall_Design": "To explore the molecular regulatory mechanism of CHKA knockout on neuronal development, C57 mice were used to knockout the CHKA gene, with wild-type C57 mice as the control group. The experiment was repeated 6 times.",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE324348",
+    "Submission_Date": "2026/12/05"
+  },
+  {
     "Accession": "GSE357973",
     "Title": "Transcriptomic responses to NXP800 in U118 and T98G human glioblastoma cells",
     "Organism": "Homo sapiens",
