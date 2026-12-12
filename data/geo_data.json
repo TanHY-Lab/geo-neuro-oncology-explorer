@@ -1,5 +1,27 @@
 [
   {
+    "Accession": "GSE287344",
+    "Title": "Spatiotemporal role of GLI2 in driving SHH-medulloblastoma tumorigenesis",
+    "Organism": "Mus musculus",
+    "Tumor_Type": "Medulloblastoma",
+    "Tumor_Subtype": "Medulloblastoma",
+    "Data_Type": "scRNA-seq",
+    "Sample_Count": 3,
+    "Platform": "24247",
+    "Country": "USA",
+    "Lab": "",
+    "Institute": "Children's National Hospital",
+    "Contributors": "Pei Yanxin",
+    "PubMed_IDs": "41706711",
+    "Supplementary_Size": "N/A",
+    "Summary": "Medulloblastoma (MB) is a malignant cerebellar tumor primarily affecting children. Among the many subtypes of MB, SHH MB with GLI2 amplification has a particularly poor prognosis. Despite being clinically recognized, whether GLI2 drives SHH-MB remains unclear. Using a genetically engineered mouse model, we show that GLI2 activation drives SHH-MB tumor formation in the cerebellum from embryonic Math1+ progenitor cells. We also find that GLI2-induced MB originates within a spatiotemporal window of cerebellar development and embryonic Math1+ granule cell progenitors (GCPs) at E13.5–E15.5 are the most susceptible. In postnatal Math1+ GCPs, additional Trp53 inactivation is required for GLI2-induced SHH-MB. Moreover, our studies reveal that the MAPK pathway is critical in GLI2-driven SHH-MB tumorigenesis and could serve as a therapeutic target. Thus, our studies uncover the developmental origins and molecular mechanisms underlying GLI2-amplified SHH-MB.",
+    "Overall_Design": "To induce activation of GLI2A, breeders were fed DOX diet starting from the time breeding was set up and all animals were kept on DOX diet until collection. GLI2A cerebellar tumor cells and over 10,000 FAC-sorted GFP+ cells from E13.5 or P5 Math1-GFP knock-in mice were loaded onto a 10x Chromiumâ¢ Next GEM Chip G to capture single cells.",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE287344",
+    "Submission_Date": "2026/12/11"
+  },
+  {
     "Accession": "GSE308100",
     "Title": "Molecular profiling of high-grade glioma patient-derived organoids and orthotopic xenografts [RNA-Seq]",
     "Organism": "Homo sapiens",
