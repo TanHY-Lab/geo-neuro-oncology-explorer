@@ -1,5 +1,27 @@
 [
   {
+    "Accession": "GSE310816",
+    "Title": "Invading glioblastoma cells evade immune surveillance by maintaining mechanocompliance via Plexin D1 and B2",
+    "Organism": "Homo sapiens",
+    "Tumor_Type": "Glioma",
+    "Tumor_Subtype": "Glioma - GBM",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 21,
+    "Platform": "34281",
+    "Country": "USA",
+    "Lab": "Li Shen lab",
+    "Institute": "Mount Sinai School of Medicine",
+    "Contributors": "Sangjo Kang; Chrystian Junqueira Alves; Haochen Tao; Christy Kolsteeg; Angela Dixon; Nadejda Tsankova; Hongyan Zou; Roland Friedel",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "Glioblastoma (GBM) is highly lethal due to wide dissemination and immunosuppression. Invading GBM cells need to squeeze through compact interstitial spaces of the brain parenchyma without attracting immune attention, but the mechanisms are poorly understood. Here we show that Plexin-D1, along with Plexin-B2, is critical to maintain mechanoplasticity of invading GBM cells through confined space. Combining live-cell imaging, confined migration assays, and in vivo studies, we demonstrate that Plexin-D1 and Plexin-B2 expression enable migrating GBM cells to withdraw long tumor microtubules to prevent from sloughing off. Failure to do so with Plexin-D1 and Plexin-B2 double deletion severely limits GBM expansion and invasion. Furthermore, we show that membrane fragments and long processes shed from migrating GBM cells with Plexin-D1/B2 double deletion attract tumor associated microglia (TAM) along the invasion paths. Understanding the relationship between GBM invasion and immune evasion may open new strategies to target GBM infiltration while boosting immune activation.",
+    "Overall_Design": "Human patient-derived glioblastoma stem cell (GSC) lines SD2 (mesenchymal) and SD3 (pro-neural) were cultured adherently on laminin in NeuroCult NS-A (human) proliferation medium with bFGF (10 ng/mL), EGF (20 ng/mL), heparin (0.0002%), and penicillinâstreptomycin. CRISPR/Cas9 manipulations: control Cas9/EGFP (WT), PLXNB2 KO, PLXND1 KO, and double KO (PB2-PD1 dKO). Three independents cell cultures were generated per condition (e.g., GSC-SD2-WT-1..3, GSC-SD2-PB2-KO-1..3, GSC-SD2-dKO-1..3, and GSC-SD3-WT-1..3, GSC-SD3-PB2-KO-1..3, GSC-SD3-PD1-KO-1..3, GSC-SD3-dKO-1..3,).",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310816",
+    "Submission_Date": "2026/12/18"
+  },
+  {
     "Accession": "GSE330045",
     "Title": "Super enhancer driven IRF2BP2 regulates glioblastoma progression [RNA-seq]",
     "Organism": "Homo sapiens",
