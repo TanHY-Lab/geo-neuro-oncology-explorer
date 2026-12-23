@@ -1,5 +1,27 @@
 [
   {
+    "Accession": "GSE297731",
+    "Title": "Prevalent mosaic driver mutations in the subventricular zone associated with poor prognosis of glioblastoma",
+    "Organism": "Homo sapiens",
+    "Tumor_Type": "Glioma",
+    "Tumor_Subtype": "Glioma - GBM",
+    "Data_Type": "bulk RNA-seq",
+    "Sample_Count": 19,
+    "Platform": "24676",
+    "Country": "South Korea",
+    "Lab": "",
+    "Institute": "Yonsei University",
+    "Contributors": "Lee Joo Ho; Kim Hyn Jung; Yoo Jihwan; Lee Yeonhee; Shim Jin Kyoung; Choi Seonah; Moon Ju Hyung; Roh Tea Hoon; Kim Eui-Hyun; Chang Jong Hee; Kim Ja Hye; Park Jung Won; Li Xue; Lee Jeong Ho; Kang Seok-Gu",
+    "PubMed_IDs": "",
+    "Supplementary_Size": "N/A",
+    "Summary": "Somatic mosaicism, including low-frequency cancer-driving mutations, has been identified in neural stem cells of the subventricular zone (SVZ), implicating a potential role in glioblastoma (GBM) pathogenesis. However, the genomic landscape and clinical significance of these mosaic driver mutations in the SVZ remain poorly defined. This large-scale study aimed to characterize mosaic driver mutations in the SVZ of patients with GBM and evaluate their genetic profiles and clinical significance.",
+    "Overall_Design": "A total of 156 samples were obtained from 52 patients diagnosed with GBM who underwent supratotal resection, including lobectomy, between 2013 and 2022. Among those, 19 samples of tumor tissues underwent RNA sequencing to evaluate gene expression profiles and clinical outcomes in relation to the presence of mosaic driver mutations in the SVZ.",
+    "AI_Summary_CN": "",
+    "AI_Summary": "",
+    "GEO_Link": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297731",
+    "Submission_Date": "2026/12/22"
+  },
+  {
     "Accession": "GSE356428",
     "Title": "Targeting the Hypoxia-Induced MYL12A-MEK/ERK Axis as a Novel Therapeutic Strategy for Glioblastoma",
     "Organism": "Homo sapiens",
